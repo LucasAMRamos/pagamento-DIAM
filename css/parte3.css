@@ -1,4 +1,4 @@
-/* Estilo básico das páginas de Pagamento */
+/* Tela parte3: escolher forma de pagamento */
 
 body {
     font-family: Arial, sans-serif;
@@ -59,7 +59,3 @@ input[type="submit"]:hover {
     background-color: #1b5e20;
 }
 
-p {
-    text-align: center;
-    color: #555555;
-}

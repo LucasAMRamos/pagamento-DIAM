@@ -1,7 +1,17 @@
 <?php
     // Recebe os dados enviados pelo grupo de Pedidos (Parte 2)
-    $id    = $_POST["id"] ?? "";
-    $valor = $_POST["valor"] ?? "";
+    // Aceita POST ou GET e vários nomes de campo, para não depender de como o outro grupo montou o envio
+    $dados = array_change_key_case($_REQUEST, CASE_LOWER);
+    $pega = function (array $nomes) use ($dados) {
+        foreach ($nomes as $n) {
+            if (isset($dados[$n]) && trim($dados[$n]) !== "") {
+                return trim($dados[$n]);
+            }
+        }
+        return "";
+    };
+    $id    = $pega(["id", "pedido", "id_pedido", "idpedido", "pedido_id", "idped", "codigo"]);
+    $valor = $pega(["valor", "total", "preco", "valor_total", "valortotal", "vlr"]);
 ?>
 
 <!DOCTYPE html>
@@ -10,7 +20,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Parte 3 - Pagamento</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/parte3.css">
 </head>
 <body>
     <div class="caixa">
