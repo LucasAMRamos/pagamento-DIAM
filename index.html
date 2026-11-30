@@ -3,10 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Teste - Pagamento</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    teste 1 2 3 
+    <div class="caixa">
+        <h2>Simular Pedido</h2>
+        <p>Página só para testar: faz o papel do grupo de Pedidos e envia para o parte3.php.</p>
 
+        <form action="parte3.php" method="post">
+            <label for="id">ID do Pedido:</label>
+            <input type="text" id="id" name="id" value="1" required>
+
+            <label for="valor">Valor (R$):</label>
+            <input type="text" id="valor" name="valor" value="35.90" required>
+
+            <input type="submit" value="Ir para o Pagamento">
+        </form>
+    </div>
 </body>
 </html>

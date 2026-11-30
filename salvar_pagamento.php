@@ -21,9 +21,12 @@ $stmt->execute();
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pagamento confirmado</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body onload="document.getElementById('envio').submit()">
+    <div class="caixa">
     <h2>Pagamento confirmado!</h2>
     <p>Encaminhando para a Entrega...</p>
 
@@ -34,5 +37,6 @@ $stmt->execute();
         <input type="hidden" name="forma_pagamento" value="<?php echo htmlspecialchars($forma); ?>">
         <noscript><input type="submit" value="Continuar"></noscript>
     </form>
+    </div>
 </body>
 </html>
