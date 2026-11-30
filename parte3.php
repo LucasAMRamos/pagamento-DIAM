@@ -14,8 +14,8 @@
 <body>
     <h2>Pagamento do Pedido</h2>
 
-    <!-- Troque o IP abaixo pelo endereço do grupo de Entrega (ou do seu script que salva no banco) -->
-    <form action="http://IP_DO_GRUPO_ENTREGA/entrega.php" method="post">
+    <!-- Salva no banco pagamentolab e depois encaminha para o grupo de Entrega (veja salvar_pagamento.php) -->
+    <form action="salvar_pagamento.php" method="post">
         
         <label for="pedido">ID do Pedido:</label><br>
         <input type="text" id="pedido" name="pedido" readonly value="<?php echo $id; ?>"><br><br>
